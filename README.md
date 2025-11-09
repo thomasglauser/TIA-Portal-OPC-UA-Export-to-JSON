@@ -55,20 +55,18 @@ the option to "Export array elements as separate nodes" when available:
 Exporting array elements as separate nodes makes it straightforward for the parser to map
 array entries to indexed names in the JSON output.
 
-Quick start (try the included demo files)
+Quick start (try the included file)
 
-This repository includes a small demo XML at `import/demo.xml` and an example JSON at
+This repository includes a small example XML at `.\test\test_import.xml` and an example JSON at
 `test/expected_export.json`. To convert the demo file and inspect the output (PowerShell):
 
 ```powershell
-# Convert demo import to JSON (writes to export/demo.json)
-python export_xml_to_json.py .\import\demo.xml .\export\demo.json MES_DATA
+# Convert test import to JSON (writes to export/demo.json)
+python export_xml_to_json.py .\test\test_import.xml .\export\demo.json MES_DATA
 
 # Preview generated JSON
 Get-Content .\export\demo.json -Raw
 ```
-
-If successful, compare `export/demo.json` with `test/expected_export.json` to verify results.
 
 CLI usage
 
@@ -78,14 +76,14 @@ The CLI accepts three positional arguments:
 python export_xml_to_json.py <input_xml> <output_json> <datablock_name>
 ```
 
--   `input_xml`: Path to the TIA Portal UANodeSet XML export (for example `import/demo.xml`)
+-   `input_xml`: Path to the TIA Portal UANodeSet XML export (for example `.\test\test_import.xml`)
 -   `output_json`: Path to write the JSON output (directories will be created if needed)
 -   `datablock_name`: Exact DB name to extract (e.g., `MES_DATA`)
 
-Example using the repo demo files:
+Example using the repo example file from the test directory:
 
 ```powershell
-python export_xml_to_json.py .\import\demo.xml .\export\result.json MES_DATA
+python export_xml_to_json.py .\test\test_import.xml .\export\result.json MES_DATA
 ```
 
 Expected output shape
