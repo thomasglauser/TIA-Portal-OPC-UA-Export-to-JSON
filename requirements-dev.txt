@@ -1,0 +1,35 @@
+﻿# TIA Portal OPC UA XML -> JSON Exporter - Development Requirements
+# ==========================================================
+#
+# Testing Dependencies
+# ------------------
+# pytest: For running unit tests that verify parser output
+#   - Compares extracted variables with expected_export.json
+#   - Used in CI workflows to validate changes
+pytest>=7.0.0
+
+# Type Checking
+# ------------
+# mypy: Static type checking (optional)
+#   - Validates type hints in the codebase
+#   - Catches potential type-related bugs early
+mypy>=1.0.0
+
+# Code Quality
+# -----------
+# black: Code formatting (optional)
+#   - Ensures consistent code style
+#   - Used in CI to verify formatting
+black>=23.0.0
+
+# flake8: Style guide enforcement (optional)
+#   - PEP 8 compliance
+#   - Catches common Python anti-patterns
+flake8>=6.0.0
+
+# Development Tools
+# ---------------
+# ipython: Enhanced Python REPL (optional)
+#   - Better for interactive testing
+#   - Useful for exploring the XML structure
+ipython>=8.0.0

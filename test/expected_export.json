@@ -1,0 +1,177 @@
+[
+    {
+        "name": "MES_DATA_StationValues",
+        "opc_path": "ns=3;s=\"MES_DATA\".\"StationValues\"",
+        "datatype": "StationValues"
+    },
+    {
+        "name": "MES_DATA_StationValues_PumpValues",
+        "opc_path": "ns=3;s=\"MES_DATA\".\"StationValues\".\"PumpValues\"",
+        "datatype": "PumpValues"
+    },
+    {
+        "name": "MES_DATA_StationValues_PumpValues_0",
+        "opc_path": "ns=3;s=\"MES_DATA\".\"StationValues\".\"PumpValues\"[0]",
+        "datatype": "PumpValues"
+    },
+    {
+        "name": "MES_DATA_StationValues_PumpValues_0_measuredVoltage",
+        "opc_path": "ns=3;s=\"MES_DATA\".\"StationValues\".\"PumpValues\"[0].\"measuredVoltage\"",
+        "datatype": "REAL"
+    },
+    {
+        "name": "MES_DATA_StationValues_PumpValues_0_measuredCurrent",
+        "opc_path": "ns=3;s=\"MES_DATA\".\"StationValues\".\"PumpValues\"[0].\"measuredCurrent\"",
+        "datatype": "REAL"
+    },
+    {
+        "name": "MES_DATA_StationValues_PumpValues_0_historyVoltage",
+        "opc_path": "ns=3;s=\"MES_DATA\".\"StationValues\".\"PumpValues\"[0].\"historyVoltage\"",
+        "datatype": "REAL"
+    },
+    {
+        "name": "MES_DATA_StationValues_PumpValues_0_historyVoltage_0",
+        "opc_path": "ns=3;s=\"MES_DATA\".\"StationValues\".\"PumpValues\"[0].\"historyVoltage\"[0]",
+        "datatype": "REAL"
+    },
+    {
+        "name": "MES_DATA_StationValues_PumpValues_0_historyVoltage_1",
+        "opc_path": "ns=3;s=\"MES_DATA\".\"StationValues\".\"PumpValues\"[0].\"historyVoltage\"[1]",
+        "datatype": "REAL"
+    },
+    {
+        "name": "MES_DATA_StationValues_PumpValues_1",
+        "opc_path": "ns=3;s=\"MES_DATA\".\"StationValues\".\"PumpValues\"[1]",
+        "datatype": "PumpValues"
+    },
+    {
+        "name": "MES_DATA_StationValues_PumpValues_1_measuredVoltage",
+        "opc_path": "ns=3;s=\"MES_DATA\".\"StationValues\".\"PumpValues\"[1].\"measuredVoltage\"",
+        "datatype": "REAL"
+    },
+    {
+        "name": "MES_DATA_StationValues_PumpValues_1_measuredCurrent",
+        "opc_path": "ns=3;s=\"MES_DATA\".\"StationValues\".\"PumpValues\"[1].\"measuredCurrent\"",
+        "datatype": "REAL"
+    },
+    {
+        "name": "MES_DATA_StationValues_PumpValues_1_historyVoltage",
+        "opc_path": "ns=3;s=\"MES_DATA\".\"StationValues\".\"PumpValues\"[1].\"historyVoltage\"",
+        "datatype": "REAL"
+    },
+    {
+        "name": "MES_DATA_StationValues_PumpValues_1_historyVoltage_0",
+        "opc_path": "ns=3;s=\"MES_DATA\".\"StationValues\".\"PumpValues\"[1].\"historyVoltage\"[0]",
+        "datatype": "REAL"
+    },
+    {
+        "name": "MES_DATA_StationValues_PumpValues_1_historyVoltage_1",
+        "opc_path": "ns=3;s=\"MES_DATA\".\"StationValues\".\"PumpValues\"[1].\"historyVoltage\"[1]",
+        "datatype": "REAL"
+    },
+    {
+        "name": "MES_DATA_StationValues_ValveValues",
+        "opc_path": "ns=3;s=\"MES_DATA\".\"StationValues\".\"ValveValues\"",
+        "datatype": "ValveValues"
+    },
+    {
+        "name": "MES_DATA_StationValues_ValveValues_0",
+        "opc_path": "ns=3;s=\"MES_DATA\".\"StationValues\".\"ValveValues\"[0]",
+        "datatype": "ValveValues"
+    },
+    {
+        "name": "MES_DATA_StationValues_ValveValues_0_isOpen",
+        "opc_path": "ns=3;s=\"MES_DATA\".\"StationValues\".\"ValveValues\"[0].\"isOpen\"",
+        "datatype": "BOOL"
+    },
+    {
+        "name": "MES_DATA_StationValues_ValveValues_0_isClosed",
+        "opc_path": "ns=3;s=\"MES_DATA\".\"StationValues\".\"ValveValues\"[0].\"isClosed\"",
+        "datatype": "BOOL"
+    },
+    {
+        "name": "MES_DATA_StationValues_ValveValues_0_lastCycles",
+        "opc_path": "ns=3;s=\"MES_DATA\".\"StationValues\".\"ValveValues\"[0].\"lastCycles\"",
+        "datatype": "ValveTimestamps"
+    },
+    {
+        "name": "MES_DATA_StationValues_ValveValues_0_lastCycles_0",
+        "opc_path": "ns=3;s=\"MES_DATA\".\"StationValues\".\"ValveValues\"[0].\"lastCycles\"[0]",
+        "datatype": "ValveTimestamps"
+    },
+    {
+        "name": "MES_DATA_StationValues_ValveValues_0_lastCycles_0_timestampOn",
+        "opc_path": "ns=3;s=\"MES_DATA\".\"StationValues\".\"ValveValues\"[0].\"lastCycles\"[0].\"timestampOn\"",
+        "datatype": "DT"
+    },
+    {
+        "name": "MES_DATA_StationValues_ValveValues_0_lastCycles_0_timestampOff",
+        "opc_path": "ns=3;s=\"MES_DATA\".\"StationValues\".\"ValveValues\"[0].\"lastCycles\"[0].\"timestampOff\"",
+        "datatype": "DT"
+    },
+    {
+        "name": "MES_DATA_StationValues_ValveValues_0_lastCycles_1",
+        "opc_path": "ns=3;s=\"MES_DATA\".\"StationValues\".\"ValveValues\"[0].\"lastCycles\"[1]",
+        "datatype": "ValveTimestamps"
+    },
+    {
+        "name": "MES_DATA_StationValues_ValveValues_0_lastCycles_1_timestampOn",
+        "opc_path": "ns=3;s=\"MES_DATA\".\"StationValues\".\"ValveValues\"[0].\"lastCycles\"[1].\"timestampOn\"",
+        "datatype": "DT"
+    },
+    {
+        "name": "MES_DATA_StationValues_ValveValues_0_lastCycles_1_timestampOff",
+        "opc_path": "ns=3;s=\"MES_DATA\".\"StationValues\".\"ValveValues\"[0].\"lastCycles\"[1].\"timestampOff\"",
+        "datatype": "DT"
+    },
+    {
+        "name": "MES_DATA_StationValues_ValveValues_1",
+        "opc_path": "ns=3;s=\"MES_DATA\".\"StationValues\".\"ValveValues\"[1]",
+        "datatype": "ValveValues"
+    },
+    {
+        "name": "MES_DATA_StationValues_ValveValues_1_isOpen",
+        "opc_path": "ns=3;s=\"MES_DATA\".\"StationValues\".\"ValveValues\"[1].\"isOpen\"",
+        "datatype": "BOOL"
+    },
+    {
+        "name": "MES_DATA_StationValues_ValveValues_1_isClosed",
+        "opc_path": "ns=3;s=\"MES_DATA\".\"StationValues\".\"ValveValues\"[1].\"isClosed\"",
+        "datatype": "BOOL"
+    },
+    {
+        "name": "MES_DATA_StationValues_ValveValues_1_lastCycles",
+        "opc_path": "ns=3;s=\"MES_DATA\".\"StationValues\".\"ValveValues\"[1].\"lastCycles\"",
+        "datatype": "ValveTimestamps"
+    },
+    {
+        "name": "MES_DATA_StationValues_ValveValues_1_lastCycles_0",
+        "opc_path": "ns=3;s=\"MES_DATA\".\"StationValues\".\"ValveValues\"[1].\"lastCycles\"[0]",
+        "datatype": "ValveTimestamps"
+    },
+    {
+        "name": "MES_DATA_StationValues_ValveValues_1_lastCycles_0_timestampOn",
+        "opc_path": "ns=3;s=\"MES_DATA\".\"StationValues\".\"ValveValues\"[1].\"lastCycles\"[0].\"timestampOn\"",
+        "datatype": "DT"
+    },
+    {
+        "name": "MES_DATA_StationValues_ValveValues_1_lastCycles_0_timestampOff",
+        "opc_path": "ns=3;s=\"MES_DATA\".\"StationValues\".\"ValveValues\"[1].\"lastCycles\"[0].\"timestampOff\"",
+        "datatype": "DT"
+    },
+    {
+        "name": "MES_DATA_StationValues_ValveValues_1_lastCycles_1",
+        "opc_path": "ns=3;s=\"MES_DATA\".\"StationValues\".\"ValveValues\"[1].\"lastCycles\"[1]",
+        "datatype": "ValveTimestamps"
+    },
+    {
+        "name": "MES_DATA_StationValues_ValveValues_1_lastCycles_1_timestampOn",
+        "opc_path": "ns=3;s=\"MES_DATA\".\"StationValues\".\"ValveValues\"[1].\"lastCycles\"[1].\"timestampOn\"",
+        "datatype": "DT"
+    },
+    {
+        "name": "MES_DATA_StationValues_ValveValues_1_lastCycles_1_timestampOff",
+        "opc_path": "ns=3;s=\"MES_DATA\".\"StationValues\".\"ValveValues\"[1].\"lastCycles\"[1].\"timestampOff\"",
+        "datatype": "DT"
+    }
+]
