@@ -1,4 +1,4 @@
-﻿# TIA Portal OPC UA XML -> JSON Exporter - Development Requirements
+# TIA Portal OPC UA XML -> JSON Exporter - Development Requirements
 # ==========================================================
 #
 # Testing Dependencies
@@ -6,7 +6,7 @@
 # pytest: For running unit tests that verify parser output
 #   - Compares extracted variables with expected_export.json
 #   - Used in CI workflows to validate changes
-pytest>=7.0.0
+pytest>=9.0.3
 
 # Type Checking
 # ------------
