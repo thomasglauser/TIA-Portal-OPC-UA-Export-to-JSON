@@ -1,4 +1,4 @@
-﻿# TIA Portal OPC UA XML -> JSON Exporter - Development Requirements
+# TIA Portal OPC UA XML -> JSON Exporter - Development Requirements
 # ==========================================================
 #
 # Testing Dependencies
@@ -13,7 +13,7 @@ pytest>=7.0.0
 # mypy: Static type checking (optional)
 #   - Validates type hints in the codebase
 #   - Catches potential type-related bugs early
-mypy>=1.0.0
+mypy>=1.20.2
 
 # Code Quality
 # -----------
