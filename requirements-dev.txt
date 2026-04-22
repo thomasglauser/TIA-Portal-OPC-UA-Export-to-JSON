@@ -1,4 +1,4 @@
-﻿# TIA Portal OPC UA XML -> JSON Exporter - Development Requirements
+# TIA Portal OPC UA XML -> JSON Exporter - Development Requirements
 # ==========================================================
 #
 # Testing Dependencies
@@ -25,7 +25,7 @@ black>=23.0.0
 # flake8: Style guide enforcement (optional)
 #   - PEP 8 compliance
 #   - Catches common Python anti-patterns
-flake8>=6.0.0
+flake8>=7.3.0
 
 # Development Tools
 # ---------------
