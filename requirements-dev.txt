@@ -1,4 +1,4 @@
-﻿# TIA Portal OPC UA XML -> JSON Exporter - Development Requirements
+# TIA Portal OPC UA XML -> JSON Exporter - Development Requirements
 # ==========================================================
 #
 # Testing Dependencies
@@ -20,7 +20,7 @@ mypy>=1.0.0
 # black: Code formatting (optional)
 #   - Ensures consistent code style
 #   - Used in CI to verify formatting
-black>=23.0.0
+black>=26.3.1
 
 # flake8: Style guide enforcement (optional)
 #   - PEP 8 compliance
