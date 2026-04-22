@@ -1,4 +1,4 @@
-﻿# TIA Portal OPC UA XML -> JSON Exporter - Development Requirements
+# TIA Portal OPC UA XML -> JSON Exporter - Development Requirements
 # ==========================================================
 #
 # Testing Dependencies
@@ -32,4 +32,4 @@ flake8>=6.0.0
 # ipython: Enhanced Python REPL (optional)
 #   - Better for interactive testing
 #   - Useful for exploring the XML structure
-ipython>=8.0.0
+ipython>=9.12.0
